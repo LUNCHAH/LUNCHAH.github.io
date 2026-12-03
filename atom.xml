@@ -6,7 +6,7 @@
   <link href="http://example.com/atom.xml" rel="self"/>
   
   <link href="http://example.com/"/>
-  <updated>2026-11-09T02:38:08.065Z</updated>
+  <updated>2026-12-03T09:37:46.327Z</updated>
   <id>http://example.com/</id>
   
   <author>
@@ -15,6 +15,29 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>DEX文件结构</title>
+    <link href="http://example.com/2026/12/03/dex%E6%96%87%E4%BB%B6%E7%BB%93%E6%9E%84/"/>
+    <id>http://example.com/2026/12/03/dex%E6%96%87%E4%BB%B6%E7%BB%93%E6%9E%84/</id>
+    <published>2026-12-02T16:00:00.000Z</published>
+    <updated>2026-12-03T09:37:46.327Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;前言&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#前言&quot;&gt;&lt;/a&gt;</summary>
+        
+      
+    
+    
+    
+    <category term="LEARN" scheme="http://example.com/categories/LEARN/"/>
+    
+    
+  </entry>
   
   <entry>
     <title>FridaLab</title>
